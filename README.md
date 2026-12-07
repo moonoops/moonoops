@@ -1,4 +1,4 @@
-**Product Manager · Enterprise B2B & AI Products** · Based in Suzhou
+**Product Manager · Enterprise B2B & AI Products**
 
 By day, I build enterprise AI agents and multi-region B2B/IoT platforms. In my spare time, I design and open-source **Personal Agent** tools—exploring cross-device orchestration, agentic UX, privacy & safety guardrails, and benchmark-driven evaluation.
 
